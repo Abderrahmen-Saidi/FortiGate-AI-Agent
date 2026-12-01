@@ -10,4 +10,4 @@ env/
 *.pdf
 rag/chroma_db/
 logs/
-*.jsonl
+*.jsonl'nsecrets/'nlogs/'nrag/docs/
