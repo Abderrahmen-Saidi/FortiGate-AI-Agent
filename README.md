@@ -93,7 +93,7 @@ python agent/agent.py                 # CLI
 
 Never commit `config.py`, tokens or `logs/`. They are in `.gitignore`.
 
-## Limitations (honest list)
+## Limitations
 
 - Rollback does not yet cover resource creation (deleting a newly created object is manual).
 - Tested manually against a FortiGate-VM lab; there is no automated test suite yet.
@@ -108,8 +108,3 @@ Never commit `config.py`, tokens or `logs/`. They are in `.gitignore`.
 - [ ] Role-based access control mapped to FortiOS admin profiles
 - [ ] Forward audit logs to a SIEM
 
-## License
-
-MIT. See [LICENSE](LICENSE).
-
-Author: [Abderrahmen Saidi](https://github.com/Abderrahmen-Saidi)
